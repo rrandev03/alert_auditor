@@ -1,0 +1,101 @@
+,Unnamed: 0,alert_name,affected_service,fire_time,resolved_time,responder,action_taken
+0,0,95th percentile latency,profile,2026-04-07 23:44:37.223794,2026-04-08 00:29:37.223794,account RE,investigated
+1,1,95th percentile latency,profile,2026-04-07 23:46:37.223794,2026-04-08 00:31:37.223794,account RE,investigated
+2,2,95th percentile latency,profile,2026-04-07 23:48:37.223794,2026-04-08 00:33:37.223794,account RE,investigated
+3,3,95th percentile latency,profile,2026-04-07 23:50:37.223794,2026-04-08 00:35:37.223794,account RE,investigated
+4,4,95th percentile latency,profile,2026-04-07 23:52:37.223794,2026-04-08 00:37:37.223794,account RE,investigated
+5,5,excessive 5xx,session management,2026-04-08 03:44:37.223794,2026-04-08 04:44:37.223794,ops offshore,monitored
+6,6,99th percentile latency,profile,2026-04-08 07:44:37.223794,2026-04-08 07:49:37.223794,db RE,auto_resolved
+7,7,99th percentile latency,profile,2026-04-08 07:46:37.223794,2026-04-08 07:51:37.223794,db RE,auto_resolved
+8,8,99th percentile latency,profile,2026-04-08 07:48:37.223794,2026-04-08 07:53:37.223794,db RE,auto_resolved
+9,9,99th percentile latency,profile,2026-04-08 07:50:37.223794,2026-04-08 07:55:37.223794,db RE,auto_resolved
+10,10,99th percentile latency,profile,2026-04-08 07:52:37.223794,2026-04-08 07:57:37.223794,db RE,auto_resolved
+11,11,95th percentile latency,login,2026-04-08 11:44:37.223794,2026-04-08 12:29:37.223794,ops,investigated
+12,12,95th percentile latency,login,2026-04-08 11:46:37.223794,2026-04-08 12:31:37.223794,ops,investigated
+13,13,95th percentile latency,login,2026-04-08 11:48:37.223794,2026-04-08 12:33:37.223794,ops,investigated
+14,14,95th percentile latency,login,2026-04-08 11:50:37.223794,2026-04-08 12:35:37.223794,ops,investigated
+15,15,95th percentile latency,login,2026-04-08 11:52:37.223794,2026-04-08 12:37:37.223794,ops,investigated
+16,16,99th percentile latency,user communications,2026-04-08 15:44:37.223794,2026-04-08 16:44:37.223794,ops offshore,monitored
+17,17,99th percentile latency,session management,2026-04-08 19:44:37.223794,2026-04-08 20:29:37.223794,db RE,investigated
+18,18,99th percentile latency,session management,2026-04-08 19:46:37.223794,2026-04-08 20:31:37.223794,db RE,investigated
+19,19,99th percentile latency,session management,2026-04-08 19:48:37.223794,2026-04-08 20:33:37.223794,db RE,investigated
+20,20,99th percentile latency,session management,2026-04-08 19:50:37.223794,2026-04-08 20:35:37.223794,db RE,investigated
+21,21,99th percentile latency,session management,2026-04-08 19:52:37.223794,2026-04-08 20:37:37.223794,db RE,investigated
+22,22,99th percentile latency,profile UI,2026-04-08 23:44:37.223794,2026-04-08 23:49:37.223794,account RE,auto_resolved
+23,23,99th percentile latency,profile UI,2026-04-08 23:46:37.223794,2026-04-08 23:51:37.223794,account RE,auto_resolved
+24,24,99th percentile latency,profile UI,2026-04-08 23:48:37.223794,2026-04-08 23:53:37.223794,account RE,auto_resolved
+25,25,99th percentile latency,profile UI,2026-04-08 23:50:37.223794,2026-04-08 23:55:37.223794,account RE,auto_resolved
+26,26,99th percentile latency,profile UI,2026-04-08 23:52:37.223794,2026-04-08 23:57:37.223794,account RE,auto_resolved
+27,27,traffic threshold exceeded,rewards,2026-04-09 03:44:37.223794,2026-04-09 04:09:37.223794,account RE,escalated
+28,28,excessive 5xx,rewards,2026-04-09 07:44:37.223794,2026-04-09 07:49:37.223794,account RE,auto_resolved
+29,29,excessive 5xx,rewards,2026-04-09 07:46:37.223794,2026-04-09 07:51:37.223794,account RE,auto_resolved
+30,30,excessive 5xx,rewards,2026-04-09 07:48:37.223794,2026-04-09 07:53:37.223794,account RE,auto_resolved
+31,31,excessive 5xx,rewards,2026-04-09 07:50:37.223794,2026-04-09 07:55:37.223794,account RE,auto_resolved
+32,32,excessive 5xx,rewards,2026-04-09 07:52:37.223794,2026-04-09 07:57:37.223794,account RE,auto_resolved
+33,33,traffic threshold exceeded,profile,2026-04-09 11:44:37.223794,2026-04-09 12:09:37.223794,ops offshore,escalated
+34,34,99th percentile latency,personalization,2026-04-09 15:44:37.223794,2026-04-09 15:49:37.223794,account RE,auto_resolved
+35,35,99th percentile latency,personalization,2026-04-09 15:46:37.223794,2026-04-09 15:51:37.223794,account RE,auto_resolved
+36,36,99th percentile latency,personalization,2026-04-09 15:48:37.223794,2026-04-09 15:53:37.223794,account RE,auto_resolved
+37,37,99th percentile latency,personalization,2026-04-09 15:50:37.223794,2026-04-09 15:55:37.223794,account RE,auto_resolved
+38,38,99th percentile latency,personalization,2026-04-09 15:52:37.223794,2026-04-09 15:57:37.223794,account RE,auto_resolved
+39,39,99th percentile latency,profile UI,2026-04-09 19:44:37.223794,2026-04-09 20:04:37.223794,ops offshore,investigated
+40,40,99th percentile latency,profile UI,2026-04-09 19:46:37.223794,2026-04-09 20:06:37.223794,ops offshore,investigated
+41,41,99th percentile latency,profile,2026-04-09 19:45:37.223794,2026-04-09 20:05:37.223794,ops offshore,investigated
+42,42,99th percentile latency,profile,2026-04-09 19:47:37.223794,2026-04-09 20:07:37.223794,ops offshore,investigated
+43,43,99th percentile latency,profile,2026-04-09 23:44:37.223794,2026-04-10 00:44:37.223794,account RE,monitored
+44,44,99th percentile latency,personalization,2026-04-10 03:44:37.223794,2026-04-10 03:49:37.223794,ops,auto_resolved
+45,45,99th percentile latency,personalization,2026-04-10 03:46:37.223794,2026-04-10 03:51:37.223794,ops,auto_resolved
+46,46,99th percentile latency,personalization,2026-04-10 03:48:37.223794,2026-04-10 03:53:37.223794,ops,auto_resolved
+47,47,99th percentile latency,personalization,2026-04-10 03:50:37.223794,2026-04-10 03:55:37.223794,ops,auto_resolved
+48,48,99th percentile latency,personalization,2026-04-10 03:52:37.223794,2026-04-10 03:57:37.223794,ops,auto_resolved
+49,49,excessive 5xx,login,2026-04-10 07:44:37.223794,2026-04-10 07:49:37.223794,account RE,auto_resolved
+50,50,excessive 5xx,login,2026-04-10 07:46:37.223794,2026-04-10 07:51:37.223794,account RE,auto_resolved
+51,51,excessive 5xx,login,2026-04-10 07:48:37.223794,2026-04-10 07:53:37.223794,account RE,auto_resolved
+52,52,excessive 5xx,login,2026-04-10 07:50:37.223794,2026-04-10 07:55:37.223794,account RE,auto_resolved
+53,53,excessive 5xx,login,2026-04-10 07:52:37.223794,2026-04-10 07:57:37.223794,account RE,auto_resolved
+54,54,95th percentile latency,session management,2026-04-10 11:44:37.223794,2026-04-10 12:09:37.223794,db RE,escalated
+55,55,excessive 4xx,profile UI,2026-04-10 15:44:37.223794,2026-04-10 16:09:37.223794,ops,escalated
+56,56,excessive 5xx,personalization,2026-04-10 19:44:37.223794,2026-04-10 19:49:37.223794,account RE,auto_resolved
+57,57,excessive 5xx,personalization,2026-04-10 19:46:37.223794,2026-04-10 19:51:37.223794,account RE,auto_resolved
+58,58,excessive 5xx,personalization,2026-04-10 19:48:37.223794,2026-04-10 19:53:37.223794,account RE,auto_resolved
+59,59,excessive 5xx,personalization,2026-04-10 19:50:37.223794,2026-04-10 19:55:37.223794,account RE,auto_resolved
+60,60,excessive 5xx,personalization,2026-04-10 19:52:37.223794,2026-04-10 19:57:37.223794,account RE,auto_resolved
+61,61,excessive 5xx,loyalty UI,2026-04-10 23:44:37.223794,2026-04-11 00:29:37.223794,ops,investigated
+62,62,excessive 5xx,loyalty UI,2026-04-10 23:46:37.223794,2026-04-11 00:31:37.223794,ops,investigated
+63,63,excessive 5xx,loyalty UI,2026-04-10 23:48:37.223794,2026-04-11 00:33:37.223794,ops,investigated
+64,64,excessive 5xx,loyalty UI,2026-04-10 23:50:37.223794,2026-04-11 00:35:37.223794,ops,investigated
+65,65,excessive 5xx,loyalty UI,2026-04-10 23:52:37.223794,2026-04-11 00:37:37.223794,ops,investigated
+66,66,traffic threshold exceeded,profile UI,2026-04-11 03:44:37.223794,2026-04-11 04:44:37.223794,account RE,monitored
+67,67,excessive 4xx,session management,2026-04-11 07:44:37.223794,2026-04-11 08:29:37.223794,ops offshore,investigated
+68,68,excessive 4xx,session management,2026-04-11 07:46:37.223794,2026-04-11 08:31:37.223794,ops offshore,investigated
+69,69,excessive 4xx,session management,2026-04-11 07:48:37.223794,2026-04-11 08:33:37.223794,ops offshore,investigated
+70,70,excessive 4xx,session management,2026-04-11 07:50:37.223794,2026-04-11 08:35:37.223794,ops offshore,investigated
+71,71,excessive 4xx,session management,2026-04-11 07:52:37.223794,2026-04-11 08:37:37.223794,ops offshore,investigated
+72,72,excessive 4xx,login,2026-04-11 11:44:37.223794,2026-04-11 12:09:37.223794,db RE,escalated
+73,73,excessive 5xx,profile,2026-04-11 15:44:37.223794,2026-04-11 16:29:37.223794,account RE,investigated
+74,74,excessive 5xx,profile,2026-04-11 15:46:37.223794,2026-04-11 16:31:37.223794,account RE,investigated
+75,75,excessive 5xx,profile,2026-04-11 15:48:37.223794,2026-04-11 16:33:37.223794,account RE,investigated
+76,76,excessive 5xx,profile,2026-04-11 15:50:37.223794,2026-04-11 16:35:37.223794,account RE,investigated
+77,77,excessive 5xx,profile,2026-04-11 15:52:37.223794,2026-04-11 16:37:37.223794,account RE,investigated
+78,78,traffic threshold exceeded,profile UI,2026-04-11 19:44:37.223794,2026-04-11 20:29:37.223794,db RE,investigated
+79,79,traffic threshold exceeded,profile UI,2026-04-11 19:46:37.223794,2026-04-11 20:31:37.223794,db RE,investigated
+80,80,traffic threshold exceeded,profile UI,2026-04-11 19:48:37.223794,2026-04-11 20:33:37.223794,db RE,investigated
+81,81,traffic threshold exceeded,profile UI,2026-04-11 19:50:37.223794,2026-04-11 20:35:37.223794,db RE,investigated
+82,82,traffic threshold exceeded,profile UI,2026-04-11 19:52:37.223794,2026-04-11 20:37:37.223794,db RE,investigated
+83,83,excessive 5xx,sign in UI,2026-04-11 23:44:37.223794,2026-04-12 00:44:37.223794,ops,monitored
+84,84,excessive 4xx,user communications,2026-04-12 03:44:37.223794,2026-04-12 04:44:37.223794,db RE,monitored
+85,85,excessive 4xx,order management,2026-04-12 07:44:37.223794,2026-04-12 08:29:37.223794,ops,investigated
+86,86,excessive 4xx,order management,2026-04-12 07:46:37.223794,2026-04-12 08:31:37.223794,ops,investigated
+87,87,excessive 4xx,order management,2026-04-12 07:48:37.223794,2026-04-12 08:33:37.223794,ops,investigated
+88,88,excessive 4xx,order management,2026-04-12 07:50:37.223794,2026-04-12 08:35:37.223794,ops,investigated
+89,89,excessive 4xx,order management,2026-04-12 07:52:37.223794,2026-04-12 08:37:37.223794,ops,investigated
+90,90,traffic threshold exceeded,user communications,2026-04-12 11:44:37.223794,2026-04-12 11:49:37.223794,ops offshore,auto_resolved
+91,91,traffic threshold exceeded,user communications,2026-04-12 11:46:37.223794,2026-04-12 11:51:37.223794,ops offshore,auto_resolved
+92,92,traffic threshold exceeded,user communications,2026-04-12 11:48:37.223794,2026-04-12 11:53:37.223794,ops offshore,auto_resolved
+93,93,traffic threshold exceeded,user communications,2026-04-12 11:50:37.223794,2026-04-12 11:55:37.223794,ops offshore,auto_resolved
+94,94,traffic threshold exceeded,user communications,2026-04-12 11:52:37.223794,2026-04-12 11:57:37.223794,ops offshore,auto_resolved
+95,95,excessive 5xx,profile,2026-04-12 15:44:37.223794,2026-04-12 16:04:37.223794,ops,investigated
+96,96,excessive 5xx,profile,2026-04-12 15:46:37.223794,2026-04-12 16:06:37.223794,ops,investigated
+97,97,excessive 5xx,profile UI,2026-04-12 15:45:37.223794,2026-04-12 16:05:37.223794,ops,investigated
+98,98,excessive 5xx,profile UI,2026-04-12 15:47:37.223794,2026-04-12 16:07:37.223794,ops,investigated
+99,99,95th percentile latency,loyalty UI,2026-04-12 19:44:37.223794,2026-04-12 20:04:37.223794,db RE,investigated
